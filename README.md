@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/ciberspar-header.svg" alt="Ciberspar — Exploring. Building. Creating." width="100%">
+
+</div>
+
 # 🐢 ¡Hola! Soy Ciberspar
 
 **Bienvenido a mi perfil de GitHub.**
@@ -9,6 +15,12 @@ Mi compañero oficial es **Baco**, la mascota de CiberSpar y Guafguaf Company.
 ---
 
 ## 🐢 Conoce a Baco
+
+<div align="center">
+
+<img src="assets/baco.svg" alt="Baco, mascota de Ciberspar" width="100%">
+
+</div>
 
 Baco es la mascota oficial de este perfil y de **Guafguaf Company**.
 
@@ -28,6 +40,18 @@ Me gusta desarrollar software, sistemas, herramientas y aplicaciones.
 | 🖥️ [BCPU](https://github.com/ciberspar/BCPU) | Desarrollo de una arquitectura de procesador propia. |
 | 📦 [Bacus-Pkg](https://github.com/ciberspar/bacus-pkg) | Proyecto de gestor de paquetes. |
 | 🐧 [ChiquiOS](https://github.com/ciberspar/chiquiOS) | Desarrollo de un sistema operativo. |
+
+---
+
+## 🐍 Mi actividad en GitHub
+
+Esta serpiente recorre mi calendario de contribuciones y se actualiza automáticamente con GitHub Actions.
+
+<div align="center">
+
+![Ciberspar contribution snake](https://raw.githubusercontent.com/ciberspar/Ciberspar/output/github-contribution-grid-snake.svg)
+
+</div>
 
 ---
 
@@ -68,3 +92,9 @@ Me gusta aprender, experimentar, mejorar mis proyectos y construir tecnología p
 
   *Ciberspar · Guafguaf Company*
 </p>
+
+<div align="center">
+
+<img src="assets/ciberspar-footer.svg" alt="Ciberspar y Baco — Keep building" width="100%">
+
+</div>
