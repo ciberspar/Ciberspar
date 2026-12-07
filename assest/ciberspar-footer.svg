@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-labelledby="title">
+<title id="title">Ciberspar y Baco — keep building</title>
+<rect width="1200" height="100" rx="16" fill="#0b1912"/>
+<path d="M22 50H1178" stroke="#2d8c55" stroke-opacity=".55"/>
+<text x="42" y="43" fill="#a5f3bd" font-family="monospace" font-size="17">CIBERSPAR · GUAFGUAF COMPANY</text>
+<text x="43" y="69" fill="#78a98a" font-family="monospace" font-size="12">KEEP BUILDING • KEEP EXPLORING • STAY CURIOUS</text>
+<g transform="translate(1020 8)">
+ <animateTransform attributeName="transform" type="translate" values="1020 8;1020 4;1020 8" dur="3s" repeatCount="indefinite"/>
+ <ellipse cx="55" cy="76" rx="52" ry="7" fill="#020906" opacity=".5"/>
+ <path d="M8 49Q14 17 54 17Q96 17 106 49Q94 68 56 69Q19 67 8 49Z" fill="#87613a" stroke="#d5a86c" stroke-width="3"/>
+ <path d="M25 47Q31 27 55 27Q83 27 91 47Q78 61 56 61Q37 60 25 47Z" fill="none" stroke="#3b2818" stroke-width="2"/>
+ <path d="M97 48Q119 36 135 49Q142 60 127 68Q111 71 100 59Z" fill="#98734a" stroke="#d5a86c" stroke-width="2"/>
+ <circle cx="129" cy="51" r="3" fill="#111"/>
+</g>
+</svg>
