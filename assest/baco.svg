@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="230" viewBox="0 0 700 230" role="img" aria-labelledby="title">
+<title id="title">Baco, mascota de Ciberspar</title>
+<rect width="700" height="230" rx="18" fill="#0b1912"/>
+<path d="M25 178H675" stroke="#2d8c55" stroke-opacity=".6"/>
+<g transform="translate(250 20)">
+ <animateTransform attributeName="transform" type="translate" values="250 20;250 14;250 20" dur="3s" repeatCount="indefinite"/>
+ <ellipse cx="100" cy="184" rx="130" ry="12" fill="#020906" opacity=".5"/>
+ <path d="M12 132Q-10 124 -16 142Q1 154 20 147" fill="#80603b" stroke="#d0a365" stroke-width="3"/>
+ <g fill="#80603b" stroke="#d0a365" stroke-width="3"><path d="M43 137Q27 151 34 174Q42 187 61 177L70 157Z"/><path d="M146 137Q165 151 159 174Q150 187 132 177L122 157Z"/></g>
+ <path d="M12 128Q18 48 96 43Q176 43 191 128Q177 160 101 165Q29 160 12 128Z" fill="#956b3e" stroke="#e0b36e" stroke-width="4"/>
+ <path d="M39 119Q46 68 97 64Q149 63 166 119Q146 148 101 149Q57 148 39 119Z" fill="none" stroke="#49331f" stroke-width="4"/>
+ <path d="M97 64L96 43M39 119L12 128M166 119L191 128M101 149L101 164" fill="none" stroke="#49331f" stroke-width="3"/>
+ <path d="M177 119Q211 95 235 116Q252 134 233 154Q211 169 188 149L174 137Z" fill="#9b774a" stroke="#d0a365" stroke-width="3"/>
+ <circle cx="225" cy="126" r="5" fill="#10140f"/><circle cx="227" cy="124" r="1.5" fill="#fff"/>
+</g>
+<text x="40" y="68" fill="#a5f3bd" font-family="monospace" font-size="24" font-weight="bold">CONOCE A BACO</text>
+<text x="40" y="98" fill="#8fbd9c" font-family="monospace" font-size="13">CURIOSIDAD · PERSEVERANCIA · CALMA</text>
+<text x="40" y="202" fill="#6eaa83" font-family="monospace" font-size="12">CIBERSPAR // GUAFGUAF COMPANY</text>
+</svg>
