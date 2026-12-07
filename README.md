@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ciberspar-header.svg" alt="Ciberspar — Exploring. Building. Creating." width="100%">
+<img src="asset/ciberspar-header.svg" alt="Ciberspar — Exploring. Building. Creating." width="100%">
 
 </div>
 
@@ -18,7 +18,7 @@ Mi compañero oficial es **Baco**, la mascota de CiberSpar y Guafguaf Company.
 
 <div align="center">
 
-<img src="assets/baco.svg" alt="Baco, mascota de Ciberspar" width="100%">
+<img src="asset/baco.svg" alt="Baco, mascota de Ciberspar" width="100%">
 
 </div>
 
@@ -95,6 +95,6 @@ Me gusta aprender, experimentar, mejorar mis proyectos y construir tecnología p
 
 <div align="center">
 
-<img src="assets/ciberspar-footer.svg" alt="Ciberspar y Baco — Keep building" width="100%">
+<img src="asset/ciberspar-footer.svg" alt="Ciberspar y Baco — Keep building" width="100%">
 
 </div>
