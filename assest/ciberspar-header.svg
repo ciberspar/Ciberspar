@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">CIBERSPAR — Retro Open Source</title>
+<desc id="desc">A dark green retro-computing banner with a terminal, animated cursor and an original tortoise mascot.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07140e"/><stop offset=".58" stop-color="#132b20"/><stop offset="1" stop-color="#071019"/></linearGradient>
+ <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c18d49"/><stop offset="1" stop-color="#604323"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7ee3a0" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="20" fill="url(#bg)"/><rect width="1200" height="330" rx="20" fill="url(#grid)"/>
+<rect x="48" y="42" width="735" height="245" rx="15" fill="#06100c" stroke="#3b9b66" stroke-opacity=".8" stroke-width="2"/>
+<path d="M48 82H783" stroke="#3b9b66" stroke-opacity=".55"/>
+<circle cx="74" cy="63" r="5" fill="#ef766b"/><circle cx="93" cy="63" r="5" fill="#e7c66c"/><circle cx="112" cy="63" r="5" fill="#6edb91"/>
+<text x="139" y="68" fill="#8db79a" font-family="monospace" font-size="13">CIBERSPAR@OPEN-SOURCE: ~</text>
+<text x="82" y="145" fill="#a5f3bd" font-family="monospace" font-size="42" font-weight="700" letter-spacing="2">CIBERSPAR</text>
+<text x="85" y="179" fill="#d9f7e2" font-family="monospace" font-size="17">Exploring. Building. Creating.</text>
+<text x="85" y="220" fill="#76c991" font-family="monospace" font-size="15">$ git commit -m "keep building"</text>
+<rect x="433" y="205" width="10" height="19" fill="#9af0b3"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<text x="85" y="260" fill="#6eaa83" font-family="monospace" font-size="12">LINUX • OPEN SOURCE • SOFTWARE • EXPERIMENTS</text>
+<g fill="#a6f3b9">
+ <circle cx="850" cy="52" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="1050" cy="87" r="3"><animate attributeName="opacity" values="1;.25;1" dur="3.1s" repeatCount="indefinite"/></circle>
+ <circle cx="1142" cy="43" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="815" cy="230" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- Original Baco mascot -->
+<g transform="translate(850 140)">
+ <animateTransform attributeName="transform" type="translate" values="850 140;850 134;850 140" dur="2.8s" repeatCount="indefinite"/>
+ <ellipse cx="145" cy="139" rx="140" ry="14" fill="#020906" opacity=".5"/>
+ <path d="M34 96Q5 87 0 107Q20 119 42 111" fill="#80603b" stroke="#d0a365" stroke-width="3"/>
+ <g fill="#80603b" stroke="#d0a365" stroke-width="3"><path d="M64 101Q47 113 52 135Q58 148 78 142L91 121Z"/><path d="M174 103Q190 113 188 135Q181 149 162 141L151 120Z"/><path d="M94 106Q83 119 87 139Q95 150 111 142L118 121Z"/><path d="M145 107Q158 120 153 140Q144 150 130 142L126 121Z"/></g>
+ <path d="M35 93Q40 30 113 25Q190 24 204 91Q194 120 151 126L74 124Q43 118 35 93Z" fill="url(#shell)" stroke="#e0b36e" stroke-width="4"/>
+ <path d="M61 88Q66 50 111 45Q157 41 178 85Q162 110 119 111Q78 110 61 88Z" fill="none" stroke="#3b2818" stroke-width="3"/>
+ <path d="M111 45L113 25M61 88L35 93M178 85L204 91M119 111L119 125" fill="none" stroke="#3b2818" stroke-width="3"/>
+ <path d="M190 86Q220 69 244 84Q262 98 247 119Q229 134 205 118L188 107Z" fill="#9b774a" stroke="#d0a365" stroke-width="3"/>
+ <circle cx="237" cy="93" r="4.5" fill="#10140f"/><circle cx="239" cy="91" r="1.5" fill="#fff"/>
+ <path d="M244 110Q251 113 255 108" fill="none" stroke="#49331f" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="850" y="313" fill="#8fbd9c" font-family="monospace" font-size="13" letter-spacing="3">BACUS SYSTEM // ONLINE</text>
+<rect x="1" y="1" width="1198" height="328" rx="20" fill="none" stroke="#4d9e6a" stroke-opacity=".55" stroke-width="2"/>
+</svg>
